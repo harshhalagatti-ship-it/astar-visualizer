@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A* Pathfinding Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-pending">
+    <header>
+        <h1>A* Algorithm Visualizer</h1>
+
+        <div class="auth-bar">
+            <span id="user-email"></span>
+            <button id="btn-logout" type="button">Log Out</button>
+        </div>
+
+        <div class="controls">
+            <button id="btn-visualize" type="button">Visualize A*</button>
+            <button id="btn-clear-path" type="button">Clear Path</button>
+            <button id="btn-reset" type="button">Reset Grid</button>
+        </div>
+
+        <div class="legend">
+            <span><i class="box start"></i> Start</span>
+            <span><i class="box end"></i> End</span>
+            <span><i class="box wall"></i> Wall (Click &amp; Drag)</span>
+            <span><i class="box visited"></i> Visited</span>
+            <span><i class="box path"></i> Shortest Path</span>
+        </div>
+    </header>
+
+    <main>
+        <div id="grid-container"></div>
+    </main>
+
+    <script src="script.js"></script>
+    <script type="module" src="guard.js"></script>
+</body>
+</html>

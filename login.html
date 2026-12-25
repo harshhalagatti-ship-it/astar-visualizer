@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — A* Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+  <main class="auth-card">
+    <h1>A* Algorithm Visualizer</h1>
+    <p class="auth-subtitle">Sign in to access the DSA lab</p>
+
+    <input id="auth-email" type="email" placeholder="Student email" required>
+    <input id="auth-password" type="password" placeholder="Password (6+ chars)" required>
+
+    <div class="auth-actions">
+      <button id="btn-login" type="button">Log In</button>
+      <button id="btn-signup" type="button">Sign Up</button>
+    </div>
+
+    <p id="auth-status" role="status"></p>
+  </main>
+
+  <script type="module" src="login.js"></script>
+</body>
+</html>
